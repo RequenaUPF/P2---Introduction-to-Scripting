@@ -1,0 +1,12 @@
+This implementations are based on the 2nd tutorial of introduction of scripting.
+- Implemented Spawn sheeps and corrected its similarity to cross exactly the bridge
+- Implemented sheep kills animation
+- Implemented heart when sheep dies (also changed some animation values in this)
+- Sheep falling to the void FX (sound and disapear)
+- More sound FX for sheep targeted and Hay shooter.
+- UI for kills and drops of sheeps
+- Menu UI
+- Main Menu connection between intro and game scenes
+- Visual FX in buttons in the title screen.
+- Personalization of the Hay Machine
+- other things I forgot I did...
